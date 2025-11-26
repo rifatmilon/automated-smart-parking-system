@@ -1,0 +1,42 @@
+# ============================================================
+#  Python Dependencies (License Plate Recognition + Database)
+# ============================================================
+
+opencv-python
+numpy
+easyocr
+requests
+mysql-connector-python
+pyserial
+Pillow
+
+
+# ==========================
+#  Arduino Requirements
+#  (Install via Arduino IDE)
+# ==========================
+
+# Core Board Support
+Arduino AVR Boards  (for Arduino Uno)
+
+# Required Arduino Libraries
+LiquidCrystal_I2C
+Servo
+Wire
+
+
+# ==========================
+#  Hardware Requirements
+# ==========================
+
+Arduino Uno (or compatible board)
+IR Sensor (x2) for Entry/Exit detection
+Servo Motor (Gate control)
+16x2 LCD (I2C interface)
+I2C Backpack for LCD
+LEDs (Green, Red, Orange)
+220Ω resistors for LEDs
+Jumper wires
+Breadboard
+5V Power Supply / USB power
+Android phone with IP Webcam app
